@@ -1,0 +1,10 @@
+{
+    "name": "bank-management-system",
+    "version": "1.0.0",
+    "description": "Bank Account Management System",
+    "main": "index.js",
+    "type": "module",
+    "scripts": {
+        "start": "node index.js"
+    }
+}
