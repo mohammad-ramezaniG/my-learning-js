@@ -1,0 +1,16 @@
+[
+  {
+    "id": "dfb9fc00-0510-45f2-893d-9e1311d48560",
+    "name": "Ali",
+    "age": 20,
+    "major": "Computer Science",
+    "createdAt": "2026-12-28T15:43:29.812Z"
+  },
+  {
+    "id": "f999c547-8a00-4065-bbcb-ed8fec0e9ffb",
+    "name": "Reza",
+    "age": 21,
+    "major": "Artificial Intelligence",
+    "createdAt": "2026-12-28T15:43:29.814Z"
+  }
+]

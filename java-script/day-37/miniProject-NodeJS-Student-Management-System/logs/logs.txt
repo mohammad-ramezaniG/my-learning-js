@@ -1,0 +1,6 @@
+[2026-12-28T15:43:29.814Z] Student created: Ali (ID: dfb9fc00-0510-45f2-893d-9e1311d48560)
+[2026-12-28T15:43:29.815Z] Student created: Reza (ID: f999c547-8a00-4065-bbcb-ed8fec0e9ffb)
+[2026-12-28T15:43:29.815Z] Student created: Sara (ID: c7b8d370-f8e6-4e76-a565-3764630072ae)
+[2026-12-28T15:43:29.819Z] Student updated: Reza (ID: f999c547-8a00-4065-bbcb-ed8fec0e9ffb)
+[2026-12-28T15:43:29.820Z] Student deleted: Sara (ID: c7b8d370-f8e6-4e76-a565-3764630072ae)
+[2026-12-28T15:43:29.821Z] Student management program completed.

@@ -1,0 +1,9 @@
+{
+  "name": "student-management-system",
+  "version": "1.0.0",
+  "description": "A Student Management System using Node.js File System",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  }
+}
