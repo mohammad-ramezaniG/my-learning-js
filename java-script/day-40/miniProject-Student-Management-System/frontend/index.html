@@ -1,0 +1,325 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Management System</title>
+
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="./js/app.js" defer></script>
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <div class="logo">
+                <div class="logo-icon">S</div>
+                <h2>Student<span>Hub</span></h2>
+            </div>
+
+            <nav class="navigation">
+
+                <p class="nav-title">MENU</p>
+
+                <a href="#" class="nav-link active">
+                    <span>▦</span>
+                    Dashboard
+                </a>
+
+                <a href="#students-section" class="nav-link">
+                    <span>♙</span>
+                    Students
+                </a>
+
+            </nav>
+
+            <div class="sidebar-footer">
+                <div class="profile-avatar">M</div>
+
+                <div>
+                    <h4>Admin</h4>
+                    <p>Administrator</p>
+                </div>
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <!-- HEADER -->
+            <header class="topbar">
+
+                <div>
+                    <h1>Dashboard</h1>
+                    <p>Manage your students easily.</p>
+                </div>
+
+                <button class="primary-btn" id="add-student-btn">
+                    + Add Student
+                </button>
+
+            </header>
+
+
+            <!-- STATS -->
+            <section class="stats-grid">
+
+                <div class="stat-card">
+                    <div class="stat-icon blue">♙</div>
+
+                    <div>
+                        <p>Total Students</p>
+                        <h2 id="total-students">0</h2>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon green">★</div>
+
+                    <div>
+                        <p>Average Grade</p>
+                        <h2 id="average-grade">0.00</h2>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon purple">▤</div>
+
+                    <div>
+                        <p>Majors</p>
+                        <h2 id="total-majors">0</h2>
+                    </div>
+                </div>
+
+            </section>
+
+
+            <!-- STUDENTS SECTION -->
+            <section class="students-section" id="students-section">
+
+                <div class="section-header">
+
+                    <div>
+                        <h2>Students</h2>
+                        <p>Manage your student records.</p>
+                    </div>
+
+                </div>
+
+
+                <!-- SEARCH AND FILTER -->
+                <div class="toolbar">
+
+                    <input
+                        type="search"
+                        id="search-input"
+                        placeholder="Search students..."
+                    >
+
+                    <select id="major-filter">
+
+                        <option value="">All Majors</option>
+
+                        <option value="Computer Engineering">
+                            Computer Engineering
+                        </option>
+
+                        <option value="Software Engineering">
+                            Software Engineering
+                        </option>
+
+                        <option value="Electrical Engineering">
+                            Electrical Engineering
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- TABLE -->
+                <div class="table-container">
+
+                    <table>
+
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Student</th>
+                                <th>Email</th>
+                                <th>Age</th>
+                                <th>Major</th>
+                                <th>Grade</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="students-table-body">
+
+                            <tr>
+                                <td colspan="7">Loading...</td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <!-- STUDENT MODAL -->
+    <div class="modal hidden" id="student-modal">
+
+        <div class="modal-content">
+
+            <div class="modal-header">
+
+                <div>
+                    <h2 id="modal-title">Add Student</h2>
+                    <p>Enter student information.</p>
+                </div>
+
+                <button class="close-btn" id="close-modal-btn">
+                    &times;
+                </button>
+
+            </div>
+
+
+            <form id="student-form">
+
+                <div class="form-group">
+
+                    <label for="student-name">Full Name</label>
+
+                    <input
+                        type="text"
+                        id="student-name"
+                        placeholder="Enter full name"
+                        minlength="2"
+                        maxlength="60"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="student-email">Email</label>
+
+                    <input
+                        type="email"
+                        id="student-email"
+                        placeholder="example@email.com"
+                        maxlength="254"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-row">
+
+                    <div class="form-group">
+
+                        <label for="student-age">Age</label>
+
+                        <input
+                            type="number"
+                            id="student-age"
+                            min="16"
+                            max="100"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="student-grade">Grade</label>
+
+                        <input
+                            type="number"
+                            id="student-grade"
+                            min="0"
+                            max="20"
+                            step="0.01"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="student-major">Major</label>
+
+                    <select id="student-major" required>
+
+                        <option value="">Select Major</option>
+
+                        <option value="Computer Engineering">
+                            Computer Engineering
+                        </option>
+
+                        <option value="Software Engineering">
+                            Software Engineering
+                        </option>
+
+                        <option value="Electrical Engineering">
+                            Electrical Engineering
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-actions">
+
+                    <button
+                        type="button"
+                        class="secondary-btn"
+                        id="cancel-btn"
+                    >
+                        Cancel
+                    </button>
+
+                    <button type="submit" class="primary-btn">
+                        Save Student
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+    <!-- TOAST -->
+    <div id="toast" class="toast"></div>
+
+</body>
+
+</html>
