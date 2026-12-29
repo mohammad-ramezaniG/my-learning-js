@@ -1,0 +1,10 @@
+{
+  "name": "user-management-dashboard",
+  "version": "1.0.0",
+  "description": "User Management Dashboard using Node.js HTTP",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  }
+}
