@@ -1,0 +1,28 @@
+student-management-api/
+│
+├── src/
+│   │
+│   ├── routes/
+│   │   └── studentRoutes.js
+│   │
+│   ├── controllers/
+│   │   └── studentController.js
+│   │
+│   ├── services/
+│   │   └── studentService.js
+│   │
+│   ├── repositories/
+│   │   └── studentRepository.js
+│   │
+│   ├── validators/
+│   │   └── studentValidator.js
+│   │
+│   ├── dtos/
+│   │   └── studentResponseDTO.js
+│   │
+│   ├── middlewares/
+│   │   └── errorHandler.js
+│   │
+│   └── server.js
+│
+└── package.json
